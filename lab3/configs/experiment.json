@@ -1,0 +1,81 @@
+{
+  "name": "Мозговой Кирилл",
+  "group": "Б24-517",
+  "N": 13,
+  "Q": 1,
+  "Y": 26,
+  "V": 15,
+  "track": "A (working choice; assignment rule unspecified)",
+  "runs": 20,
+  "seeds": [
+    3000,
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010,
+    3011,
+    3012,
+    3013,
+    3014,
+    3015,
+    3016,
+    3017,
+    3018,
+    3019
+  ],
+  "budget": 3600,
+  "nsga_population": 60,
+  "weighted_population": 30,
+  "weights": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.6,
+      0.2,
+      0.2
+    ],
+    [
+      0.2,
+      0.6,
+      0.2
+    ],
+    [
+      0.2,
+      0.2,
+      0.6
+    ]
+  ],
+  "mutation_sigma": 0.08,
+  "mutation_probability": 0.3333333333333333,
+  "crossover": "BLX-alpha .3; probability .9",
+  "normalization_scale": [
+    140.0,
+    115.0,
+    60.0
+  ],
+  "normalization_offset": [
+    140.0,
+    0.0,
+    0.0
+  ],
+  "reference": "nondominated 11x11x11 grid, approximate, independent of runs"
+}
