@@ -1,0 +1,4 @@
+scenario,status,status_code,lp_cost,milp_cost,integrality_gap_percent,mip_gap,nodes,seconds,lp_seconds,greedy_cost,greedy_gap_percent,greedy_seconds,selected
+base,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,507.7533324638059,560.0,9.329762060034657,0.0,1,0.0030660789998364635,0.0034510650002630427,560.0,0.0,0.0008147799999278504,"[3, 8, 12, 15]"
+deficit,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,554.1100709907023,653.0,15.14394012393533,0.0,1,0.0031834210003580665,0.0019847050007228972,670.5,2.679938744257274,0.0003082749999521184,"[3, 8, 11, 14]"
+stress,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,826.1474049730757,998.4,17.252864085228794,0.0,0,0.004242211999553547,0.0020998239997425117,998.4000000000001,1.1386902816668273e-14,0.0003112190006504534,"[2, 3, 6, 8, 11, 12, 14, 15]"

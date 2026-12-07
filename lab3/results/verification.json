@@ -1,0 +1,65 @@
+{
+  "base": {
+    "lp": {
+      "checked": true,
+      "valid": true,
+      "max_violation": 0.0,
+      "objective_recomputed": 507.75333246380586
+    },
+    "milp": {
+      "checked": true,
+      "valid": true,
+      "max_violation": 0.0,
+      "objective_recomputed": 560.0,
+      "integer_error": 0.0
+    },
+    "greedy": {
+      "checked": true,
+      "valid": true,
+      "max_violation": 0.0,
+      "objective_recomputed": 560.0
+    }
+  },
+  "deficit": {
+    "lp": {
+      "checked": true,
+      "valid": true,
+      "max_violation": 0.0,
+      "objective_recomputed": 554.1100709907023
+    },
+    "milp": {
+      "checked": true,
+      "valid": true,
+      "max_violation": 0.0,
+      "objective_recomputed": 653.0,
+      "integer_error": 0.0
+    },
+    "greedy": {
+      "checked": true,
+      "valid": true,
+      "max_violation": 0.0,
+      "objective_recomputed": 670.5
+    }
+  },
+  "stress": {
+    "lp": {
+      "checked": true,
+      "valid": true,
+      "max_violation": 0.0,
+      "objective_recomputed": 826.1474049730758
+    },
+    "milp": {
+      "checked": true,
+      "valid": true,
+      "max_violation": 0.0,
+      "objective_recomputed": 998.4000000000001,
+      "integer_error": 0.0
+    },
+    "greedy": {
+      "checked": true,
+      "valid": true,
+      "max_violation": 0.0,
+      "objective_recomputed": 998.4000000000001
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "networkx": "3.7",
+  "scipy_highs": "1.8.0",
+  "seed": 10113
+}
